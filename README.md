@@ -7,6 +7,8 @@ Playwright tests for https://www.saucedemo.com using JavaScript.
 - Excel files : manual test cases
 
 ## Run
+```bash
 npm install
 npx playwright install
 npx playwright test --project=chromium
+```
